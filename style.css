@@ -144,7 +144,48 @@ button{
         width: 100%;
         justify-content: space-between;
         gap: 5px;
+
+    }
+    nav a{
+        font-size: 14px;
+
+    }
+    main{
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        height: 86vh;
+        width: 90%;
+        gap: 2vh;
+
+    }
+    .copy{
+        width: 100%;
+
+    }
+    .copy h1{
+        font-size: 7vw;
+
+
+    }
+    .copy p{
+        font-size: 3.5vw;
+        margin-bottom: 2vh;
+
+    }
+    button{
+        font-size: 15px;
+        padding: 15px 25px;
+
+    }
+    .art{
+        width: 65%;
+
+    }
+    .art img{
+        max-height: 32vh;
         
     }
+
     
 }
