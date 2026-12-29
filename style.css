@@ -124,7 +124,7 @@ button{
 }
 /* Mobile Responsive  */
 
-@media (max-width:768) {
+@media (max-width:393px) {
     header{
         flex-wrap: wrap;
         height: 14vh;
@@ -184,7 +184,7 @@ button{
     }
     .art img{
         max-height: 32vh;
-        
+
     }
 
     
